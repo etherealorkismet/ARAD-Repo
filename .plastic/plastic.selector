@@ -1,0 +1,4 @@
+repository "ARAD 2026-12-16_05-16-16/ARAD@18966918675555@cloud"
+  path "/"
+    br "/main"
+    co "/main"
